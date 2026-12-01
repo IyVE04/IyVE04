@@ -16,10 +16,10 @@
 ![](https://streak-stats.demolab.com/?user=IyVE04&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=IyVE04&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-  ## 💰 You can help me by Donating
+  <!--## 💰 You can help me by Donating
   <!--[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/e) -->
 
-<!--<a href="https://github.com/IyVE04/myself/blob/main/mysite/page/index/payqr.jpeg?raw=true" >![UPI](https://img.shields.io/badge/UPI-Payment-28A745?style=for-the-badge)</a>-->
+<a href="https://github.com/IyVE04/myself/blob/main/mysite/page/index/payqr.jpeg?raw=true" >![UPI](https://img.shields.io/badge/UPI-Payment-28A745?style=for-the-badge)</a>-->
 
   
 
